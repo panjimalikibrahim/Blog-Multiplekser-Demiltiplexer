@@ -1,0 +1,140 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.7;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+/* 🔧 FIX LIST DI HEADER */
+header ul {
+  list-style: none;      
+  padding: 0;
+  margin-top: 15px;
+}
+
+header ul li {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: #e0e7ff;
+}
+
+/* MAIN CONTENT */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* SECTION */
+section {
+  background-color: #ffffff;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  border-left: 6px solid #6366f1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  color: #4338ca;
+  margin-bottom: 12px;
+}
+
+section p {
+  margin-bottom: 10px;
+  text-align: justify;
+}
+
+/* LIST (UNTUK ISI ARTIKEL) */
+main ul {
+  padding-left: 25px;
+  margin-top: 10px;
+}
+
+main ul li {
+  margin-bottom: 6px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th,
+table td {
+  border: 1px solid #c7d2fe;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background-color: #6366f1;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #eef2ff;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #1e1b4b;
+  color: #e0e7ff;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  main {
+    margin: 20px auto;
+  }
+
+  section {
+    padding: 20px;
+  }
+}

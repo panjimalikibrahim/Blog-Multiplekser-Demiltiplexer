@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Multiplekser & Demultiplekser | Teknik Digital</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Multiplekser dan Demultiplekser</h1>
+      <p>Mata Kuliah Teknik Digital</p>
+      <ul>
+        <li>Panji Malik Ibrahim | 202431202</li>
+        <li>Muhammad Nafis Dhiyaulhaq | 202431161</li>
+      </ul>
+    </header>
+
+    <main>
+      <section>
+        <h2>Pendahuluan</h2>
+        <p>
+          Dalam perkembangan teknologi modern, sistem digital memegang peranan
+          penting dalam berbagai bidang, seperti komputer, telekomunikasi,
+          otomasi industri, dan perangkat elektronik sehari-hari. Sistem digital
+          bekerja dengan memproses data dalam bentuk sinyal biner, yaitu logika
+          0 dan 1. Oleh karena itu, diperlukan rangkaian logika yang mampu
+          mengatur, memilih, dan menyalurkan data secara efisien agar sistem
+          dapat bekerja dengan optimal. Dalam sistem digital, pengolahan dan
+          pengiriman data memerlukan rangkaian logika yang efisien. Dua komponen
+          penting yang sering digunakan adalah multiplekser dan demultiplekser.
+          Multiplekser berfungsi untuk memilih satu data dari beberapa sumber
+          input dan mengarahkannya ke satu jalur output, sedangkan
+          demultiplekser berfungsi untuk menyalurkan satu data input ke beberapa
+          jalur output yang berbeda berdasarkan sinyal seleksi.
+        </p>
+        <p>
+          Penggunaan multiplekser dan demultiplekser sangat membantu dalam
+          menghemat jumlah jalur data, meningkatkan efisiensi rangkaian, serta
+          menyederhanakan desain sistem digital. Kedua rangkaian ini banyak
+          diterapkan pada sistem komputer, rangkaian mikrokontroler, sistem
+          komunikasi digital, serta perangkat elektronik lainnya. Oleh karena
+          itu, pemahaman mengenai konsep, prinsip kerja, dan penerapan
+          multiplekser dan demultiplekser menjadi hal yang penting bagi
+          mahasiswa Teknik Informatika maupun Teknik Elektro. Melalui pembahasan
+          pada artikel ini, diharapkan pembaca dapat memahami fungsi, cara
+          kerja, serta perbedaan antara multiplekser dan demultiplekser dalam
+          sistem teknik digital.
+        </p>
+      </section>
+
+      <section>
+        <h2>Pengertian Multiplekser</h2>
+        <p>
+          Multiplekser (MUX) adalah rangkaian logika digital yang berfungsi
+          untuk memilih satu dari beberapa input data dan meneruskannya ke satu
+          jalur output. Proses pemilihan input dilakukan menggunakan sinyal
+          seleksi yang disebut select line. Setiap kombinasi nilai pada select
+          line akan menentukan input mana yang aktif dan diteruskan ke output.
+        </p>
+        <p>
+          Multiplekser sangat berguna dalam sistem digital karena mampu
+          mengurangi jumlah jalur data yang digunakan. Dengan adanya
+          multiplekser, beberapa sumber data dapat berbagi satu jalur output,
+          sehingga desain rangkaian menjadi lebih sederhana dan efisien. Hal ini
+          sangat penting terutama pada sistem digital berskala besar yang
+          memiliki banyak input data.
+        </p>
+        <p>
+          Dalam penerapannya, multiplekser banyak digunakan pada sistem komputer
+          untuk pemilihan data pada bus, pada mikrokontroler untuk pengalihan
+          sinyal input, serta pada sistem komunikasi digital untuk pengiriman
+          data secara efisien. Oleh karena itu, multiplekser menjadi salah satu
+          komponen dasar yang wajib dipahami dalam mata kuliah Teknik Digital.
+        </p>
+      </section>
+
+      <section>
+        <h2>Prinsip Kerja Multiplekser</h2>
+        <p>
+          Prinsip kerja multiplekser didasarkan pada kombinasi logika dari
+          select line yang berfungsi sebagai penentu input mana yang akan
+          dipilih. Select line bekerja dengan sistem logika biner, di mana
+          setiap kombinasi nilai logika 0 dan 1 akan mewakili satu input
+          tertentu yang aktif.
+        </p>
+        <p>
+          Ketika nilai select line diubah, maka input yang aktif juga akan
+          berubah sesuai dengan kombinasi logika tersebut. Input yang terpilih
+          akan diteruskan langsung ke output, sedangkan input lainnya berada
+          dalam kondisi tidak aktif. Dengan cara kerja ini, multiplekser mampu
+          memilih satu data dari banyak input hanya dengan satu jalur output.
+        </p>
+        <p>
+          Sebagai contoh, pada multiplekser 4:1 digunakan dua buah select line.
+          Kombinasi nilai dari kedua select line tersebut menghasilkan empat
+          kemungkinan pilihan input. Prinsip ini memungkinkan multiplekser
+          digunakan secara fleksibel dalam berbagai sistem digital, terutama
+          pada sistem yang membutuhkan pemilihan data secara cepat dan efisien.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contoh Multiplekser 2:1</h2>
+        <p>
+          Multiplekser 2:1 merupakan jenis multiplekser paling sederhana yang
+          terdiri dari dua buah input data, yaitu I0 dan I1, satu buah jalur
+          seleksi (S), serta satu buah output (Y). Multiplekser ini digunakan
+          untuk memilih salah satu dari dua input berdasarkan nilai logika pada
+          select line.
+        </p>
+        <p>
+          Apabila nilai select line S = 0, maka input I0 akan dipilih dan
+          diteruskan ke output Y. Sebaliknya, jika nilai select line S = 1, maka
+          input I1 yang akan diteruskan ke output. Dengan demikian, output dari
+          multiplekser selalu mengikuti input yang sedang dipilih oleh select
+          line.
+        </p>
+        <p>
+          Multiplekser 2:1 sering digunakan sebagai dasar dalam pembentukan
+          multiplekser dengan jumlah input yang lebih besar, seperti
+          multiplekser 4:1 atau 8:1. Selain itu, rangkaian ini juga banyak
+          digunakan dalam sistem digital sederhana sebagai pengalih jalur data.
+        </p>
+      </section>
+
+      <section>
+        <h2>Jenis-Jenis Multiplekser</h2>
+        <p>
+          Multiplekser memiliki beberapa jenis yang dibedakan berdasarkan jumlah
+          input yang dimilikinya. Semakin banyak jumlah input pada sebuah
+          multiplekser, maka semakin banyak pula jalur seleksi (select line)
+          yang dibutuhkan untuk menentukan input yang aktif. Berikut adalah
+          beberapa jenis multiplekser yang umum digunakan dalam sistem digital.
+        </p>
+        <p>
+          Secara umum, jumlah select line yang diperlukan pada sebuah
+          multiplekser dapat ditentukan menggunakan prinsip logaritma biner,
+          yaitu jumlah select line sama dengan log₂ dari jumlah input. Prinsip
+          ini memungkinkan perancangan multiplekser yang efisien dan terstruktur
+          dalam sistem teknik digital.
+        </p>
+        <ul>
+          <li>Multiplekser 2:1</li>
+          <li>Multiplekser 4:1</li>
+          <li>Multiplekser 8:1</li>
+          <li>Multiplekser 16:1</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Pengertian Demultiplekser</h2>
+        <p>
+          Demultiplekser (DEMUX) adalah rangkaian logika digital yang berfungsi
+          untuk menyalurkan satu input data ke salah satu dari beberapa output
+          berdasarkan nilai jalur seleksi (select line). Dengan kata lain,
+          demultiplekser memungkinkan satu sumber data untuk didistribusikan ke
+          beberapa tujuan yang berbeda secara terkontrol.
+        </p>
+        <p>
+          Demultiplekser merupakan kebalikan dari multiplekser. Jika
+          multiplekser bekerja dengan memilih satu input dari banyak input untuk
+          diteruskan ke satu output, maka demultiplekser bekerja dengan menerima
+          satu input dan mengarahkannya ke salah satu dari banyak output. Output
+          yang dipilih ditentukan oleh kombinasi nilai logika pada select line,
+          sedangkan output lainnya berada dalam kondisi tidak aktif.
+        </p>
+        <p>
+          Dalam penerapannya, demultiplekser sering digunakan pada sistem
+          distribusi data, sistem komunikasi digital, serta rangkaian kontrol
+          pada perangkat elektronik. Pemahaman tentang demultiplekser sangat
+          penting karena komponen ini berperan dalam pengaturan jalur keluaran
+          data pada sistem teknik digital.
+        </p>
+      </section>
+
+      <section>
+        <h2>Prinsip Kerja Demultiplekser</h2>
+        <p>
+          Prinsip kerja demultiplekser didasarkan pada penggunaan select line
+          untuk menentukan output mana yang akan menerima data. Demultiplekser
+          menerima satu input data, kemudian mendistribusikannya ke salah satu
+          output yang dipilih berdasarkan kombinasi nilai logika pada select
+          line.
+        </p>
+        <p>
+          Ketika nilai select line berubah, maka output yang aktif juga akan
+          berubah sesuai dengan kombinasi logika tersebut. Output yang terpilih
+          akan menerima data dari input, sedangkan output lainnya akan berada
+          dalam kondisi tidak aktif atau bernilai logika nol. Dengan mekanisme
+          ini, demultiplekser mampu mengatur distribusi data secara terkontrol
+          dan efisien.
+        </p>
+        <p>
+          Sebagai contoh, pada demultiplekser 1:4 digunakan dua buah select line
+          yang menghasilkan empat kemungkinan kombinasi output. Prinsip kerja
+          ini memungkinkan demultiplekser digunakan dalam sistem komunikasi
+          digital, rangkaian kontrol, serta aplikasi lain yang memerlukan
+          pengaturan jalur keluaran data.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contoh Demultiplekser 1:2</h2>
+        <p>
+          Demultiplekser 1:2 merupakan bentuk demultiplekser paling sederhana
+          yang terdiri dari satu input data, yaitu D, satu jalur seleksi (S),
+          dan dua buah output, yaitu Y0 dan Y1. Rangkaian ini digunakan untuk
+          mendistribusikan satu data ke salah satu dari dua jalur keluaran.
+        </p>
+        <p>
+          Apabila nilai select line S = 0, maka output Y0 akan aktif dan
+          menerima data dari input D, sedangkan output Y1 berada dalam kondisi
+          tidak aktif. Sebaliknya, jika nilai select line S = 1, maka data dari
+          input D akan diteruskan ke output Y1, dan output Y0 berada dalam
+          kondisi tidak aktif. Demultiplekser 1:2 sering digunakan sebagai dasar
+          untuk memahami cara kerja demultiplekser dengan jumlah output yang
+          lebih besar, seperti demultiplekser 1:4 atau 1:8. Selain itu,
+          rangkaian ini juga banyak diterapkan dalam sistem distribusi data dan
+          rangkaian kontrol pada sistem digital.
+        </p>
+      </section>
+
+      <section>
+        <h2>Perbedaan Multiplekser dan Demultiplekser</h2>
+        <table>
+          <tr>
+            <th>Multiplekser</th>
+            <th>Demultiplekser</th>
+          </tr>
+          <tr>
+            <td>Banyak input, satu output</td>
+            <td>Satu input, banyak output</td>
+          </tr>
+          <tr>
+            <td>Digunakan untuk memilih data</td>
+            <td>Digunakan untuk mendistribusikan data</td>
+          </tr>
+          <tr>
+            <td>Menghemat jalur data</td>
+            <td>Mengatur jalur keluaran</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Penerapan dalam Kehidupan Sehari-hari</h2>
+        <ul>
+          <li>Sistem komunikasi digital</li>
+          <li>Rangkaian mikrokontroler</li>
+          <li>Sistem komputer</li>
+          <li>Pengolahan sinyal digital</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Referensi Pembelajaran</h2>
+        <table>
+          <tr>
+            <th>No</th>
+            <th>Sumber</th>
+            <th>Keterangan</th>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>Wikipedia</td>
+            <td>Penjelasan dasar Multiplekser dan Demultiplekser</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>All About Circuits</td>
+            <td>Artikel teknik digital dan rangkaian logika</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Buku Teknik Digital</td>
+            <td>Materi pendukung perkuliahan Teknik Digital</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Video Pembelajaran YouTube</h2>
+        <ul>
+          <li>
+            <a
+              href="https://youtu.be/HIeQhZ9Gq5s?si=Qe7FuKr_QoBay7WF"
+              target="_blank"
+            >
+              Penjelasan Multiplekser dan Demultiplekser (Bahasa Indonesia)
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://youtu.be/aQlF-9i3fAA?si=kmOl-ha1y3-bviyk"
+              target="_blank"
+            >
+              Multiplexer & Demultiplexer Digital Logic
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://youtu.be/omP79nOTISs?si=ZU85BK3Pa3Kz4GXm"
+              target="_blank"
+            >
+              Tutorial Teknik Digital – MUX & DEMUX
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Kesimpulan</h2>
+        <p>
+          Multiplekser dan demultiplekser merupakan rangkaian dasar yang
+          memiliki peran sangat penting dalam sistem teknik digital.
+          Multiplekser berfungsi untuk memilih satu data dari beberapa input dan
+          meneruskannya ke satu jalur output, sedangkan demultiplekser berfungsi
+          untuk mendistribusikan satu input data ke beberapa output yang berbeda
+          berdasarkan sinyal seleksi. Pemahaman mengenai konsep, prinsip kerja,
+          serta jenis-jenis multiplekser dan demultiplekser membantu mahasiswa
+          dalam memahami cara pengaturan jalur data pada sistem digital. Kedua
+          rangkaian ini tidak hanya menyederhanakan desain rangkaian, tetapi
+          juga meningkatkan efisiensi dan keandalan sistem.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 | Blog Multiplekser & Demiltiplexer | Teknik Digital</p>
+    </footer>
+  </body>
+</html>
